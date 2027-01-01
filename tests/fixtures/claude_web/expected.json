@@ -1,0 +1,13 @@
+{
+ "title": "Trip",
+ "messages": [
+  [
+   "user",
+   "Plan Samarkand\n[file: budget.xlsx]"
+  ],
+  [
+   "assistant",
+   "Two days is enough"
+  ]
+ ]
+}
