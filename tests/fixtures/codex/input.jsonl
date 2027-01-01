@@ -1,0 +1,7 @@
+{"timestamp": "2026-12-03T09:00:00Z", "type": "session_meta", "payload": {"id": "x1", "cwd": "/tmp/p"}}
+{"timestamp": "2026-12-03T09:00:00Z", "type": "response_item", "payload": {"type": "message", "role": "developer", "content": [{"type": "input_text", "text": "rules"}]}}
+{"timestamp": "2026-12-03T09:00:00Z", "type": "response_item", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "<environment_context>x</environment_context>"}]}}
+{"timestamp": "2026-12-03T09:00:00Z", "type": "response_item", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "Add dark mode"}]}}
+{"timestamp": "", "type": "event_msg", "payload": {"type": "user_message", "message": "Add dark mode"}}
+{"timestamp": "2026-12-03T09:01:00Z", "type": "response_item", "payload": {"type": "function_call", "name": "shell", "arguments": "{}"}}
+{"timestamp": "2026-12-03T09:00:00Z", "type": "response_item", "payload": {"type": "message", "role": "assistant", "content": [{"type": "output_text", "text": "Done"}]}}

@@ -1,0 +1,13 @@
+{
+ "title": "Add dark mode",
+ "messages": [
+  [
+   "user",
+   "Add dark mode"
+  ],
+  [
+   "assistant",
+   "[tool: shell]\nDone"
+  ]
+ ]
+}
