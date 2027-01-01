@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+transcript.md
+brief.md
+HANDOFF.md
+conversations*.json
+*.zip
