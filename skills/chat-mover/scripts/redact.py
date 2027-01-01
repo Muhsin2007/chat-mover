@@ -17,6 +17,7 @@ SECRETS = [
 ASSIGN = re.compile(
     r"(?i)\b((?:[\w-]*(?:password|passwd|secret|api[_-]?key|access[_-]?token|auth[_-]?token))|пароль)"
     r"(\"?\s*[:=]\s*[\"']?)(?!\[)([^\s\"',;]{6,})")
+URL_PASSWORD = re.compile(r"(\b[a-z][a-z0-9+.-]*://[^\s/:@]+:)[^\s/@]+(?=@)", re.I)
 CARD = re.compile(r"(?<![\d-])\d(?:[ -]?\d){12,18}(?![\d-])")
 PERSONAL = [
     ("EMAIL", r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+"),
@@ -40,5 +41,6 @@ def redact(text, personal=False):
     for label, rx in SECRETS + (PERSONAL if personal else []):
         text = re.sub(rx, lambda m, l=label: mark(l), text, flags=re.S)
     text = ASSIGN.sub(lambda m: m[1] + m[2] + mark("SECRET"), text)
+    text = URL_PASSWORD.sub(lambda m: m[1] + mark("URL_PASSWORD"), text)
     text = CARD.sub(lambda m: mark("CARD") if _luhn(m[0]) else m[0], text)
     return text, found

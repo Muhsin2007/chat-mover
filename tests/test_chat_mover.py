@@ -95,8 +95,15 @@ class Redaction(unittest.TestCase):
                 self.assertNotIn(s, clean)
 
     def test_keeps_normal_text(self):
-        for s in ["order 1234 5678 9012 3456", "the password reset page", "version 1.2.3", "mail a@b.com"]:
+        for s in ["order 1234 5678 9012 3456", "the password reset page", "version 1.2.3", "mail a@b.com",
+                  "postgres://user@host/db", "https://example.com:8080/a@b"]:
             self.assertEqual(redact(s), (s, {}))
+
+    def test_hides_only_url_password(self):
+        pw = "hunter" + "2pass"
+        clean, found = redact(f"use postgres://admin:{pw}@db.local:5432/app now")
+        self.assertEqual(clean, "use postgres://admin:[REDACTED URL_PASSWORD]@db.local:5432/app now")
+        self.assertEqual(found, {"URL_PASSWORD": 1})
 
     def test_personal_is_optional(self):
         self.assertEqual(redact("a@b.com +998 90 123 45 67", True)[1], {"EMAIL": 1, "PHONE": 1})
