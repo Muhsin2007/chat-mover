@@ -7,6 +7,7 @@ SECRETS = [
     ("PRIVATE_KEY", r"-----BEGIN [A-Z ]*PRIVATE KEY-----.*?(?:-----END [A-Z ]*PRIVATE KEY-----|\Z)"),
     ("ANTHROPIC_KEY", r"\bsk-ant-[\w-]{20,}"),
     ("OPENAI_KEY", r"\bsk-(?:proj-)?[\w-]{20,}"),
+    ("STRIPE_KEY", r"\b(?:sk|rk)_(?:live|test)_[A-Za-z0-9]{16,}"),
     ("GITHUB_TOKEN", r"\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_\w{30,})"),
     ("AWS_KEY", r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b"),
     ("GOOGLE_KEY", r"\bAIza[\w-]{35}"),

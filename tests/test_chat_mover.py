@@ -84,7 +84,8 @@ class Adapters(unittest.TestCase):
 class Redaction(unittest.TestCase):
     def test_hides_secrets(self):
         # Built from pieces so that secret scanners ignore this file.
-        samples = ["sk-" + "ant-" + "a1B2" * 8, "gh" + "p_" + "a1B2" * 9, "AK" + "IA" + "ABCD" * 4,
+        samples = ["sk-" + "ant-" + "a1B2" * 8, "sk_" + "live_" + "a1B2" * 6, "rk_" + "test_" + "c3D4" * 6,
+                   "gh" + "p_" + "a1B2" * 9, "AK" + "IA" + "ABCD" * 4,
                    "AI" + "za" + "a" * 35, "123456789" + ":" + "a" * 35, "4242 4242 4242 4242",
                    "DB_PASSWORD=" + "hunter2hunter2", '"api_key": "' + "zzzzzzzzzz" + '"']
         for s in samples:
