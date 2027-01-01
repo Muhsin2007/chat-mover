@@ -1,0 +1,7 @@
+{
+  "name": "chat-mover",
+  "version": "0.1.0",
+  "description": "Move a conversation between AI assistants as a short, verified brief.",
+  "author": {"name": "Muhsin2007"},
+  "license": "MIT"
+}
