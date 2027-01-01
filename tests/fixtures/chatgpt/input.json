@@ -1,0 +1,115 @@
+[
+ {
+  "id": "c1",
+  "title": "Coffee shop",
+  "update_time": 1767225630.0,
+  "current_node": "u2",
+  "mapping": {
+   "r": {
+    "id": "r",
+    "parent": null,
+    "children": [
+     "s"
+    ],
+    "message": null
+   },
+   "s": {
+    "id": "s",
+    "parent": "r",
+    "children": [
+     "u1"
+    ],
+    "message": {
+     "author": {
+      "role": "system"
+     },
+     "create_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "hidden"
+      ]
+     },
+     "metadata": {}
+    }
+   },
+   "u1": {
+    "id": "u1",
+    "parent": "s",
+    "children": [
+     "a1",
+     "a1b"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1767225600.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Name my coffee shop"
+      ]
+     },
+     "metadata": {}
+    }
+   },
+   "a1": {
+    "id": "a1",
+    "parent": "u1",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1767225610.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Old answer: Bean There"
+      ]
+     },
+     "metadata": {}
+    }
+   },
+   "a1b": {
+    "id": "a1b",
+    "parent": "u1",
+    "children": [
+     "u2"
+    ],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1767225620.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Try Morning Lamp"
+      ]
+     },
+     "metadata": {}
+    }
+   },
+   "u2": {
+    "id": "u2",
+    "parent": "a1b",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1767225630.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Yes, we take Morning Lamp"
+      ]
+     },
+     "metadata": {}
+    }
+   }
+  }
+ }
+]
