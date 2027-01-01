@@ -1,0 +1,8 @@
+{"type": "summary", "summary": "Fix login"}
+{"type": "user", "isMeta": true, "message": {"role": "user", "content": "meta"}}
+{"type": "user", "timestamp": "2026-12-02T09:00:00Z", "message": {"role": "user", "content": "Login fails<system-reminder>x</system-reminder>"}}
+{"type": "assistant", "timestamp": "2026-12-02T09:00:05Z", "message": {"role": "assistant", "content": [{"type": "text", "text": "Looking"}]}}
+{"type": "assistant", "timestamp": "2026-12-02T09:00:06Z", "message": {"role": "assistant", "content": [{"type": "tool_use", "name": "Edit", "input": {"file_path": "auth.py"}}]}}
+{"type": "user", "message": {"role": "user", "content": [{"type": "tool_result", "content": "ok"}]}}
+{"type": "assistant", "isSidechain": true, "message": {"role": "assistant", "content": [{"type": "text", "text": "side"}]}}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "text", "text": "Fixed"}]}}
